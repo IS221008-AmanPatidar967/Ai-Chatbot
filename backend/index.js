@@ -172,3 +172,6 @@ app.listen(5003, () => {
   );
 
 });
+
+// API_KEY=AIzaSyBT0o7lz_SPreT71sPVVZatErqzwHcLdt8
+// PORT=5003
